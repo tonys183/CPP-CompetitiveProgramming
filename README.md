@@ -1,31 +1,31 @@
-# Programación competitiva en C++
+# Competitive Programming in C++
 
 <p align="center">
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=plastic&logo=cplusplus&logoColor=white">
-  <a href="LICENSE"><img alt="Licencia GPL-3.0" src="https://img.shields.io/github/license/tonys183/CPP-CompetitiveProgramming?style=plastic&label=Licencia&logo=opensourceinitiative&logoColor=white"></a>
+  <a href="LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/github/license/tonys183/CPP-CompetitiveProgramming?style=plastic&label=License&logo=opensourceinitiative&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="#algoritmos">Algoritmos</a> · <a href="#práctica">Práctica</a> · <a href="#concursos">Concursos</a>
+  <a href="#algorithms">Algorithms</a> · <a href="#practice">Practice</a> · <a href="#contests">Contests</a>
 </p>
 
-Colección de algoritmos y soluciones a problemas de programación competitiva desarrollados en C++. El repositorio reúne implementaciones de referencia, ejercicios de práctica y soluciones de concursos de Codeforces y AtCoder.
+Collection of algorithms and solutions to competitive programming problems developed in C++. The repository brings together reference implementations, practice exercises, and solutions to Codeforces and AtCoder contests.
 
-## Algoritmos
+## Algorithms
 
-[Implementaciones de algoritmos y estructuras de datos](algorithms/), incluyendo recorridos BFS y DFS, caminos mínimos, árboles de expansión mínima, conjuntos disjuntos, hashing y operaciones con bits.
+[Implementations of algorithms and data structures](algorithms/), including BFS and DFS traversals, shortest paths, minimum spanning trees, disjoint sets, hashing, and bit operations.
 
-## Práctica
+## Practice
 
-Soluciones a ejercicios organizadas por tema y dificultad.
+Exercise solutions organized by topic and difficulty.
 
 ### [BFS](practice/BFS/)
 
 - [easy](practice/BFS/easy/)
 
-## Concursos
+## Contests
 
-Soluciones organizadas por plataforma y concurso, junto con una [plantilla en C++](contests/template.cpp).
+Solutions organized by platform and contest, along with a [C++ template](contests/template.cpp).
 
 ### [AtCoder](contests/AtCoder/)
 
